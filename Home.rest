@@ -10,5 +10,5 @@ This tool is developed within the University of Leeds and is optimised for its i
 ============
 In this wiki
 ============
-* [[Using the Blackboard Quiz Generator]]: a user guide to the tool, which can be `found at this link <https://woosteruk.github.io/bbquizmaster/]`_.
+* [[Using the Blackboard Quiz Generator]]: a user guide to the tool, which can be `found at this link <https://woosteruk.github.io/bbquizmaster/>`_.
 * [[Roadmap]]: a list of priorities and yes-to-be-prioritised milestones.
