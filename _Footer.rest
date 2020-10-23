@@ -1,0 +1,3 @@
+.. class:: center
+
+[[Take me back to the main wiki page|Home]] | `Take me to the quiz generator <https://woosteruk.github.io/bbquizmaster/>`_
