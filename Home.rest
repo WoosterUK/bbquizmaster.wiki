@@ -1,0 +1,14 @@
+========
+Overview
+========
+Blackboard Quiz Generator is a tool for generating multiple-answer questions formatted in a way that is suitable for import as question pools in Blackboard. Through the use of random variables, it enables the user to create five hundred instances of a given question, providing students with an essentially randomised experience akin to a regular e-assessment tool such as Numbas or Moebius. Unlike those systems, Blackboard is not able to handle free-text input in a mathematically sophisticated way, and thus only pre-defined answers are available.
+
+Nevertheless, as a native tool for Blackboard it has certain advantages, such as immediate and accurate access to marks from these small assessments. This document is not intended to discuss use cases in detail, but one immediate use case is so that an academic can implement adaptive release for materials contingent on the score on a randomly-parametrised quiz.
+
+This tool is developed within the University of Leeds and is optimised for its instance of Blackboard. Please note that other institutions' systems may use different conventions for, *inter alia*, announcing MathJax content.
+
+============
+In this wiki
+============
+* [[Using the Blackboard Quiz Generator]]: a user guide to the tool, which can be `found at this link <https://woosteruk.github.io/bbquizmaster/]`_.
+* [[Roadmap]]: a list of priorities and yes-to-be-prioritised milestones.
